@@ -23,7 +23,7 @@ repository               : "myeungsuk-gsu/myeungsuk-gsu.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "Myeung_Headshot_512.png"
   name             : "Myeung Suk Oh"
   pronouns         : # example: "she/her"  
   bio              : "Assistant Professor in the Department of Electrical and Computer Engineering"
