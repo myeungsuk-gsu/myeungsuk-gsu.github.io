@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Myeung Suk Oh"
 title_separator          : "-"
 name                     : &name "Myeung Suk Oh"
-description              : &description "Myeung Suk Oh's Academic Webpage"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Myeung Suk Oh | Assistant Professor at Georgia Southern University | Wireless Communications, AI/ML, and Decentralized Optimization"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://myeungsuk-gsu.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "Myeung_Headshot_512.jpg"
   name             : "Myeung Suk Oh"
   pronouns         : # example: "she/her"  
-  bio              : "Assistant Professor in the Department of Electrical and Computer Engineering"
+  bio              : "Assistant Professor, Electrical and Computer Engineering"
   location         : "Statesboro, GA, USA"
   employer         : "Georgia Southern University"
   uri              : # URL
