@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-About Me
+## About Me
 
 I am an Assistant Professor in the Department of Electrical and Computer Engineering at Georgia Southern University. My research focuses on the intersection of wireless communications, machine learning, and decentralized optimization, with an emphasis on developing intelligent, efficient, and scalable solutions for next-generation wireless networked systems.
 
