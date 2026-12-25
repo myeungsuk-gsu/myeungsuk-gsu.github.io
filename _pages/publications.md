@@ -41,11 +41,3 @@ For the most up-to-date publication list, please visit my
 8. **M. S. Oh**, G. Kim, and H. Park, "A Study on the Effective Feature Space in Machine-Learning-Based Link Adaptation," *KIEES Summer Conference*, Jeju, Korea, Aug. 2015.
 
 9. **M. S. Oh**, G. Kim, and H. Park, "A Study on the Link Adaptation using Reinforcement Learning in MIMO BIC-OFDM Systems," *KICS Summer Conference*, Jeju, Korea, Jun. 2015.
-
-## Manuscripts Under Review
-
-1. **M. S. Oh**, A. B. Das, T. Kim, J. Liu, D. J. Love, and C. G. Brinton, "Deep Reinforcement Learning-based Energy-Aware Client Selection and Resource Allocation for Federated Wireless Positioning," submitted to *IEEE Transactions on Vehicular Technology*.
-
-2. P. Qiu, P. Khanduri, **M. S. Oh**, H. Yang, C. Dong, M. Hong, and J. Liu, "SO-Lazy-BiO: Accelerate Bilevel Optimization with Periodic Second-Order Information Refreshes," submitted to *International Conference on Artificial Intelligence and Statistics (AISTATS)*.
-
-3. Z. Zhang, T. Zhou, J. Huang, **M. S. Oh**, A. Velasquez, N. D. Bastian, and J. Liu, "SWEEP: Achieving Global Convergence and Enabling Pareto Front Exploration for Deep Neural MORL," submitted to *International Conference on Learning Representations (ICLR)*.
